@@ -1,5 +1,5 @@
 **Python Setup**
-- [Which Python setup should I use?](/Pythons-setup-and-Documentation)
+- [Which Python setup should I use?](https://github.com/mcow7j/Python-Setup/wiki/Pythons-setup-and-Documentation)
 - [Setting up local version of Python](Useful Code and Commands/Python Code/Setting up Local version of Python)
 - [Running and making Python Scripts on ken-sas-02](Useful Code and Commands/Python Code/Running and making Python Scripts)
 - [Technical info on Python project structure](Useful Code and Commands/Python Code/Technical info on Python project structure)
