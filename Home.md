@@ -1,6 +1,6 @@
 Python Setup Wiki
 
-** Set up **
+**Set up**
 - [Setting up local version of Python](https://github.com/mcow7j/Python-Setup/wiki/Setting-up-Local-version-of-Python)
 
 **General Python resources**
