@@ -9,7 +9,7 @@ General Python resources
 [Best practices and useful tricks](/Setting up Python and Jupyter Notebooks)
 Useful Code
 
-[The only PANDAS documentation you will ever need](/PANDAS)
+[The only PANDAS documentation you will ever need](Python-Setup/wiki/Importing-and-exporting-data-from-Excel-with-PANDAS)
 [Importing and exporting data from Excel](/Importing and exporting data from Excel with PANDAS)
 [Exporting to PowerPoint](/Exporting to PowerPoint)
 [Making graphs using Matplotlib and Plotly](/Making graphs using Matplotlib and Plotly)
