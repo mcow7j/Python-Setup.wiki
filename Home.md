@@ -1,7 +1,6 @@
 Python Setup Wiki
 
 ** Set up **
-- [Which Python setup should I use?](Useful Code and Commands/Python Code/Which Python setup should I use?)
 - [Setting up local version of Python](Useful Code and Commands/Python Code/Setting up Local version of Python)
 
 **General Python resources**
