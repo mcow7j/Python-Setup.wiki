@@ -5,8 +5,8 @@ To install packages you can’t be connected to the VPN or the CACI network as s
 #### Step 1  
 You can install MiniConda from <a href="https://docs.conda.io/en/latest/miniconda.html" target="_blank">here</a> using the appropriate link (generally you will want 64-bit latest version for windows however some people have been having issues with Python 3.9).
 #### Step 2 
-- Copy the batch script stored in (\\ken-file-09\IAG\Common\General Data\Python Setup\setup_python_env v0.5.bat) to a place locally on your computer.
-- Disconnect from vpn/CACI network.
+- Copy the batch script [here](https://github.com/mcow7j/Python-Setup/blob/main/setup_python_env%20v0.5.bat) to a place locally on your computer. You can do this by just coping text into a text editor e.g notepad and save as a .bat file.
+- Disconnect from vpn.
 - Now run the file. To do this double left click on the copied file in file explorer.
 - Enter all the things it asks you for. You might have to do some exploring in file explorer to find where your Miniconda is stored on your computer e.g for me it is C:\Users\mcowley\Miniconda3.
 #### Step 3 (optional)
