@@ -1,7 +1,7 @@
 Python Setup Wiki
 
 ** Set up **
-- [Setting up local version of Python](Useful Code and Commands/Python Code/Setting up Local version of Python)
+- [Setting up local version of Python](https://github.com/mcow7j/Python-Setup/wiki/Setting-up-Local-version-of-Python)
 
 **General Python resources**
 - [The only PANDAS documentation you will ever need](https://github.com/mcow7j/Python-Setup/wiki/Pandas-Documentation)
