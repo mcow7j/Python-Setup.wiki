@@ -30,7 +30,7 @@ To export 1 DataFrame to 1 sheet of an excel workbook use .to_excel method on df
 
 ```python
 #State the path of the excel workbook
-path_excel = r'/iag/iag/iag1/Reed/iag03843/output/Python_output/test.xlsx' #the r signals that this is window path
+path_excel = r'/output/Python_output/test.xlsx' #the r signals that this is window path
 #export single data frame
 df.to_excel(path_excel,sheet_name='example df') 
 
